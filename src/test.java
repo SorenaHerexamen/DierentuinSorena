@@ -1,1 +1,2 @@
-sdfsfsf
+public class test {
+}
